@@ -7,9 +7,10 @@
     <meta name="description" content="Independent Entebbe Marriott Hotel visitor guide covering rooms, dining, amenities, and proximity to Entebbe International Airport.">
     <title>Home | Entebbe Marriott Hotel Visitor Guide</title>
 
-    <link rel="icon" href="images/marriott-logo.webp" type="image/webp">
+    <link rel="icon" href="images/marriott-logo.jpg" type="image/jpeg">
+    <link rel="preload" as="image" href="images/entebbe-marriott.webp" fetchpriority="high">
     <link rel="stylesheet" href="styles/project.css">
-    <link rel="stylesheet" href="styles/project-large.css">
+    <link rel="stylesheet" href="styles/project-large.css" media="(min-width: 48rem)">
     <script src="scripts/project.js" defer></script>
 </head>
 
@@ -17,7 +18,7 @@
     <header>
         <div class="brand-box">
             <a href="index.html" class="brand-link">
-                <img src="images/marriott-logo.webp"
+                <img src="images/marriott-logo.jpg"
                     alt="Marriott Hotel logo" 
                     width="90" 
                     height="60">
@@ -42,7 +43,8 @@
                 src="images/entebbe-marriott.webp"
                 alt="Landscaped hotel entrance and pathway in Entebbe"
                 width="1400"
-                height="700" >
+                height="700"
+                fetchpriority="high">
 
 
             <div class="overlay-text">
@@ -60,7 +62,7 @@
                 <div class="card-grid">
                     <article class="info-card">
                         <img
-                            src="images/hotel-room.webp"
+                            src="images/hotel-room.jpg"
                             alt="Guest room interior with bed, seating area, and natural light"
                             width="600"
                             height="400"
@@ -75,7 +77,7 @@
 
                     <article class="info-card">
                         <img
-                            src="images/hotel-pool.webp"
+                            src="images/hotel-pool.jpg"
                             alt="Outdoor pool and wellness lounge area surrounded by greenery"
                             width="600"
                             height="400"
@@ -90,7 +92,7 @@
 
                     <article class="info-card">
                         <img
-                            src="images/entebbe-lake.webp"
+                            src="images/entebbe-lake.jpg"
                             alt="Shoreline and palm trees along Lake Victoria in Entebbe"
                             width="600"
                             height="400"

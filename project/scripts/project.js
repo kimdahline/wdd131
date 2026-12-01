@@ -8,7 +8,7 @@ const catalogItems = [
         category: "Rooms",
         highlight: "Workspace & garden or lake view",
         description: "Comfortable room layout tailored for business travelers and short Entebbe stays with seating and Wi-Fi.",
-        image: "images/hotel-room.webp",
+        image: "images/hotel-room.jpg",
         alt: "Deluxe hotel room with bed, desk area, and warm lighting"
     },
     {
@@ -17,7 +17,7 @@ const catalogItems = [
         category: "Rooms",
         highlight: "Separate living area & lounge access",
         description: "Spacious suite option offering extra room to relax or hold small meetings during extended visits.",
-        image: "images/hotel-suite.webp",
+        image: "images/hotel-suite.jpg",
         alt: "Spacious hotel suite with lounge seating and large window"
     },
     {
@@ -26,7 +26,7 @@ const catalogItems = [
         category: "Dining",
         highlight: "Breakfast, local favorites & international plates",
         description: "Casual dining venue serving morning meals, grilled dishes, and refreshment options throughout the day.",
-        image: "images/hotel-dining.webp",
+        image: "images/hotel-dining.jpg",
         alt: "Dining room table setting with plated meals and glassware"
     },
     {
@@ -35,7 +35,7 @@ const catalogItems = [
         category: "Dining",
         highlight: "Light bites, coffee & evening refreshments",
         description: "Relaxed gathering space ideal for informal catch-ups, afternoon breaks, or waiting between plans.",
-        image: "images/hotel-lounge.webp",
+        image: "images/hotel-lounge.jpg",
         alt: "Lounge seating area with coffee table and warm lighting"
     },
     {
@@ -44,7 +44,7 @@ const catalogItems = [
         category: "Wellness",
         highlight: "Sun deck & leisure relaxation",
         description: "Outdoor pool area where guests can unwind under the sun after travel or daytime outings.",
-        image: "images/hotel-pool-outdoor.webp",
+        image: "images/hotel-pool-outdoor.jpg",
         alt: "Outdoor swimming pool surrounded by lounge chairs and greenery"
     },
     {
@@ -53,7 +53,7 @@ const catalogItems = [
         category: "Wellness",
         highlight: "Cardio, strength equipment & daily routines",
         description: "Equipped workout space supporting consistent exercise habits while away from home.",
-        image: "images/hotel-gym.webp",
+        image: "images/hotel-gym.jpg",
         alt: "Fitness room with treadmills, weights, and bright interior"
     }
 ];
