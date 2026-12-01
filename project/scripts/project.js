@@ -284,9 +284,23 @@ function initInquiryForm() {
         return;
     }
 
-    formEl.addEventListener("submit", (event) => {
-        event.preventDefault();
+    const submitButton = formEl.querySelector(".submit-btn");
+    if (!submitButton) {
+        return;
+    }
 
+    formEl.addEventListener("keydown", (event) => {
+        if (
+            event.key === "Enter" &&
+            event.target instanceof HTMLInputElement &&
+            event.target.type !== "radio"
+        ) {
+            event.preventDefault();
+            submitButton.click();
+        }
+    });
+
+    submitButton.addEventListener("click", () => {
         if (!formEl.checkValidity()) {
             formEl.reportValidity();
             return;
@@ -306,13 +320,20 @@ function initInquiryForm() {
         const allInquiries = saveInquiry(inquiryRecord);
         const dateDisplay = inquiryRecord.visitDate ? inquiryRecord.visitDate : `Not specified`;
 
-        feedbackEl.innerHTML = `
-            <div class="feedback-card">
-                <h3>Visitor Inquiry Recorded</h3>
-                <p>Thank you, <strong>${inquiryRecord.name}</strong>. Your inquiry regarding <strong>${inquiryRecord.topic}</strong> has been saved locally (total saved inquiries: ${allInquiries.length}).</p>
-                <p><strong>Preferred Contact:</strong> ${inquiryRecord.contactMethod} (${inquiryRecord.email}) · <strong>Estimated Visit Date:</strong> ${dateDisplay}</p>
-            </div>
-        `;
+        const feedbackCard = document.createElement("div");
+        feedbackCard.className = "feedback-card";
+
+        const feedbackHeading = document.createElement("h3");
+        feedbackHeading.textContent = "Visitor Inquiry Recorded";
+
+        const thankYou = document.createElement("p");
+        thankYou.textContent = `Thank you, ${inquiryRecord.name}. Your inquiry regarding ${inquiryRecord.topic} has been saved locally (total saved inquiries: ${allInquiries.length}).`;
+
+        const contactSummary = document.createElement("p");
+        contactSummary.textContent = `Preferred Contact: ${inquiryRecord.contactMethod} (${inquiryRecord.email}) · Estimated Visit Date: ${dateDisplay}`;
+
+        feedbackCard.append(feedbackHeading, thankYou, contactSummary);
+        feedbackEl.replaceChildren(feedbackCard);
 
         formEl.reset();
     });
