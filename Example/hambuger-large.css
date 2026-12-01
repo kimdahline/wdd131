@@ -1,0 +1,17 @@
+@media (min-width: 640px) {
+    #menu {
+        display: none; /* Hide hamburger button on desktop */
+    }
+
+    nav {
+        display: block;
+        position: static;
+        width: auto;
+        background: none;
+    }
+
+    nav ul {
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+}

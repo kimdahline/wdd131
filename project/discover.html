@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Dahline Kimbugwe">
+    <meta name="description" content="Explore meeting facilities, local Entebbe attractions near Lake Victoria, and submit a sample visitor inquiry for Entebbe Marriott Hotel.">
+    <title>Discover Entebbe &amp; Meetings | Entebbe Marriott Hotel Visitor Guide</title>
+
+    <link rel="stylesheet" href="styles/project.css">
+    <link rel="stylesheet" href="styles/project-large.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="brand-box">
+            <a href="index.html" class="brand-link">
+                <img
+                    src="images/marriott-logo.webp"
+                    alt="Marriott Hotel logo"
+                    width="90"
+                    height="60"
+                >
+                <span class="site-title">Entebbe Marriott Guide</span>
+            </a>
+        </div>
+
+        <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms &amp; Amenities</a></li>
+                <li><a href="discover.html" aria-current="page">Discover Entebbe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner" aria-labelledby="discover-heading">
+            <div class="section-inner">
+                <h1 id="discover-heading">Meetings &amp; Discover Entebbe</h1>
+                <p>
+                    Learn about hotel meeting spaces, explore notable attractions around Entebbe, and send a sample visitor inquiry.
+                </p>
+            </div>
+        </section>
+
+        <section class="meetings-section" aria-labelledby="meetings-heading">
+            <div class="section-inner meetings-layout">
+                <div class="meetings-info">
+                    <h2 id="meetings-heading">Meetings &amp; Event Spaces</h2>
+                    <p>
+                        Designed for regional workshops, corporate gatherings, and private receptions, hotel event areas combine flexible seating layouts with convenient airport access for visiting delegates.
+                    </p>
+                    <ul class="feature-list">
+                        <li><strong>Boardrooms:</strong> Quiet spaces suited for executive discussions and small planning teams.</li>
+                        <li><strong>Conference Hall:</strong> Adaptable layouts for seminars, presentations, and networking sessions.</li>
+                        <li><strong>Event Support:</strong> Audiovisual setup, high-speed connectivity, and catering coordination.</li>
+                    </ul>
+                </div>
+
+                <div class="meetings-media">
+                    <img
+                        src="images/hotel-meeting.webp"
+                        alt="Conference room arranged with tables, chairs, and presentation screen"
+                        width="650"
+                        height="430"
+                        loading="lazy"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <section class="attractions-section" aria-labelledby="attractions-heading">
+            <div class="section-inner">
+                <h2 id="attractions-heading">Local Attractions in Entebbe</h2>
+                <p class="section-intro">Popular outdoor and cultural stops within easy reach of the hotel.</p>
+
+                <div class="card-grid">
+                    <article class="info-card">
+                        <img
+                            src="images/botanical-gardens.webp"
+                            alt="Shaded walking path lined with tall tropical trees in Entebbe Botanical Gardens"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                        >
+                        <div class="card-body">
+                            <div>
+                                <h3>Entebbe Botanical Gardens</h3>
+                                <p>Established near the shores of Lake Victoria, these historic gardens feature tropical trees, birdlife, and peaceful walking trails.</p>
+                            </div>
+                            <p class="offer-meta">Ideal for: Nature walks &amp; birdwatching</p>
+                        </div>
+                    </article>
+
+                    <article class="info-card">
+                        <img
+                            src="images/uwec-wildlife.webp"
+                            alt="Lush green sanctuary grounds at Uganda Wildlife Conservation Education Centre"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                        >
+                        <div class="card-body">
+                            <div>
+                                <h3>Uganda Wildlife Conservation Education Centre</h3>
+                                <p>Often called Entebbe Zoo, UWEC introduces visitors to Uganda's native wildlife and conservation programs in a lakeside habitat.</p>
+                            </div>
+                            <p class="offer-meta">Ideal for: Family visits &amp; conservation tours</p>
+                        </div>
+                    </article>
+
+                    <article class="info-card">
+                        <img
+                            src="images/lake-victoria-shore.webp"
+                            alt="Calm waters and shoreline breeze along Lake Victoria at sunset"
+                            width="600"
+                            height="400"
+                            loading="lazy"
+                        >
+                        <div class="card-body">
+                            <div>
+                                <h3>Lake Victoria Waterfront</h3>
+                                <p>Enjoy breezy lakeside promenades, local craft markets, and scenic views across Africa's largest freshwater lake.</p>
+                            </div>
+                            <p class="offer-meta">Ideal for: Evening strolls &amp; local crafts</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="inquiry-form" class="form-section" aria-labelledby="form-heading">
+            <div class="section-inner form-layout">
+                <div>
+                    <h2 id="form-heading">Visitor Guide Inquiry Form</h2>
+                    <p>
+                        Have a question about rooms, meeting facilities, or visiting Entebbe? Complete this form to receive an instant on-page confirmation.
+                    </p>
+                    <p class="form-disclaimer">
+                        <strong>Note:</strong> This is an educational WDD 131 project form and does not submit real hotel bookings.
+                    </p>
+                </div>
+
+                <form id="visitor-form" class="inquiry-form" method="get" action="discover.html">
+                    <fieldset>
+                        <legend>Visitor Details</legend>
+
+                        <div class="form-field">
+                            <label for="visitor-name">Full Name <span class="req">*</span></label>
+                            <input
+                                type="text"
+                                id="visitor-name"
+                                name="visitorName"
+                                required
+                                autocomplete="name"
+                                placeholder="e.g., Grace Namukasa"
+                            >
+                        </div>
+
+                        <div class="form-field">
+                            <label for="visitor-email">Email Address <span class="req">*</span></label>
+                            <input
+                                type="email"
+                                id="visitor-email"
+                                name="visitorEmail"
+                                required
+                                autocomplete="email"
+                                placeholder="e.g., grace@example.com"
+                            >
+                        </div>
+
+                        <div class="form-field">
+                            <label for="visit-date">Estimated Visit Date</label>
+                            <input
+                                type="date"
+                                id="visit-date"
+                                name="visitDate"
+                            >
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Topic of Interest</legend>
+
+                        <div class="form-field">
+                            <label for="inquiry-topic">Primary Inquiry Area <span class="req">*</span></label>
+                            <select id="inquiry-topic" name="inquiryTopic" required>
+                                <option value="" disabled selected>Select a topic...</option>
+                                <option value="Rooms &amp; Dining">Rooms &amp; Dining</option>
+                                <option value="Meetings &amp; Events">Meetings &amp; Events</option>
+                                <option value="Entebbe Attractions">Entebbe Attractions</option>
+                                <option value="Airport Access">Airport Access</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <span class="group-label">Preferred Contact Method</span>
+                            <div class="choice-row">
+                                <label class="choice-label" for="contact-email">
+                                    <input type="radio" id="contact-email" name="contactMethod" value="Email" checked>
+                                    Email
+                                </label>
+                                <label class="choice-label" for="contact-phone">
+                                    <input type="radio" id="contact-phone" name="contactMethod" value="Phone">
+                                    Phone
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="visitor-message">Questions or Notes <span class="req">*</span></label>
+                            <textarea
+                                id="visitor-message"
+                                name="visitorMessage"
+                                rows="4"
+                                required
+                                placeholder="Share what you would like to know about Entebbe or the hotel..."
+                            ></textarea>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="submit-btn">Send Visitor Inquiry</button>
+
+                    <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Entebbe Marriott Hotel Visitor Guide · Uganda</p>
+
+        <nav aria-label="Footer navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms &amp; Amenities</a></li>
+                <li><a href="discover.html">Discover Entebbe</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+        </nav>
+
+        <p>Independent student project by Dahline Kimbugwe &copy; 2026</p>
+    </footer>
+</body>
+</html>

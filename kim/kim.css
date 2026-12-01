@@ -1,0 +1,73 @@
+header {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    gap:1rem;
+    z-index: 2;
+    background-color: grey;
+    color:aliceblue;
+    position: relative;
+
+
+}
+
+
+#menu::before {
+    content: "☰" ;
+}
+
+#menu.open::after {
+    content: "X" ;
+}
+
+#menu {
+    display: inline-flex;
+    min-width: 20px;
+    min-height: 20px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font:inherit;
+    border: 0;
+    border-radius:4px;
+    background-color: bisque;
+
+}
+
+ header nav {
+    position:absolute;
+    display: none;
+    top:100%;
+    left:0;
+    right:0;
+    background-color: GREY;
+    
+
+}
+
+nav.open {
+    display: block;
+}
+
+ header nav li {
+   display: flex;
+   flex-direction: column;
+   list-style: none;
+
+}
+
+ header nav a {
+    text-decoration: none;
+}
+
+header nav a:hover,
+header nav a:focus-visible{
+    color:burlywood;
+    text-decoration: underline;
+
+}
+
+
+

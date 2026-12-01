@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta
     name="description"
-    content="My WDD 131 website plan for an independent visitor guide to Kampala Marriott Hotel.">
-  
+    content="WDD 131 website plan for an independent visitor guide to Entebbe Marriott Hotel in Uganda."
+  >
   <meta name="author" content="Dahline Kimbugwe">
-  <title>Website Plan | Kampala Marriott Hotel Visitor Guide</title>
+  <title>Website Plan | Entebbe Marriott Hotel Visitor Guide</title>
   <link rel="stylesheet" href="styles/siteplan.css">
 </head>
 
@@ -19,23 +19,26 @@
         class="brand-logo"
         src="images/marriott-logo.webp"
         alt="Marriott logo over a hotel pool photograph"
+        width="120"
+        height="80"
       >
       <div>
         <h1>Website Plan</h1>
-        <p>Kampala Marriott Hotel Visitor Guide</p>
+        <p>Entebbe Marriott Hotel Visitor Guide</p>
       </div>
     </div>
 
     <p>
-      This is my plan for an informational website about Kampala Marriott Hotel
+      This is my plan for an informational website about Entebbe Marriott Hotel
       and its location in Uganda.
     </p>
 
     <p class="notice">
       <strong>About my project:</strong>
       I am creating this website as an independent class project. It is not an
-      official Marriott website, and it will not take bookings. I will cite the
-      source of the logo image on my finished website’s references page.
+      official Marriott website, and it will not take real bookings. I will cite
+      the sources of all images and reference information on my finished
+      website's references page.
     </p>
   </header>
 
@@ -48,16 +51,18 @@
           class="site-logo"
           src="images/marriott-logo.webp"
           alt="Marriott logo over a hotel pool photograph"
+          width="120"
+          height="80"
         >
-        <h3>Kampala Marriott Hotel Visitor Guide</h3>
+        <h3>Entebbe Marriott Hotel Visitor Guide</h3>
       </div>
 
       <p>
         <strong>Why I chose this name:</strong>
         I chose this name because it tells visitors what my website is about
-        and where the hotel is located. I added “Visitor Guide” to show that
-        my project will share information for people interested in the hotel
-        and Kampala.
+        and where the hotel is located. Adding "Visitor Guide" clarifies that
+        the site provides helpful overview information for travelers exploring
+        Entebbe and nearby areas.
       </p>
     </section>
 
@@ -65,32 +70,28 @@
       <h2 id="purpose-heading">2. Site Purpose</h2>
 
       <p>
-        I want my website to help visitors learn about Kampala Marriott Hotel,
+        I want my website to help visitors learn about Entebbe Marriott Hotel,
         its location, rooms, dining, amenities, and meeting facilities. I also
-        plan to share information about selected attractions in Kampala so
-        visitors can learn more about places they may want to explore.
+        share information about selected attractions in Entebbe so visitors can
+        plan local activities during their trip.
       </p>
 
       <p>
-        I plan to organize the website into three pages. The <strong>Home</strong>
-        page will introduce the hotel and its location. The
-        <strong>Rooms and Dining</strong> page will describe publicly listed
-        rooms, restaurants, and amenities. The
-        <strong>Meetings and Kampala</strong> page will cover event facilities,
-        nearby places, and a contact form for my class project.
+        I plan to organize the website into three main pages plus a references
+        page linked in the footer. The <strong>Home</strong> page
+        (<code>index.html</code>) introduces the hotel, highlights key sections,
+        and shares location and airport proximity details. The <strong>Rooms
+        &amp; Amenities</strong> page (<code>rooms.html</code>) presents rooms,
+        dining, and wellness options with interactive category filtering and a
+        saved stay list in <code>localStorage</code>. The <strong>Discover
+        Entebbe</strong> page (<code>discover.html</code>) covers meetings and
+        local attractions along with a standard inquiry form that displays an
+        on-page confirmation.
       </p>
 
       <p>
-        I would like to add JavaScript features that let visitors filter
-        information cards and save a favorite item in localStorage. The form
-        will show an on-page confirmation, but it will not send a real hotel
-        inquiry or booking.
-      </p>
-
-      <p>
-        I will check hotel details against public sources and cite any outside
-        information or images I use on a references page in my finished
-        website.
+        I will verify hotel and attraction details against public sources and
+        list every image and information source on <code>references.html</code>.
       </p>
     </section>
 
@@ -104,14 +105,14 @@
 
       <ul>
         <li>
-          Where is the hotel in Kampala, and how far is it from Entebbe
+          Why is the hotel in Entebbe, and how far is it from Entebbe
           International Airport?
         </li>
         <li>
-          What dining, wellness, and meeting facilities does the hotel list?
+          What dining, wellness, and meeting facilities does the hotel offer?
         </li>
         <li>
-          What cultural attractions can I visit while I am in Kampala?
+          What attractions and activities can I explore while I am in Entebbe?
         </li>
       </ul>
     </section>
@@ -120,9 +121,9 @@
       <h2 id="colors-heading">4. Color Schema</h2>
 
       <p>
-        I chose navy, warm cream, and gold because I want the website to feel
-        calm and polished while keeping the text easy to read. This is my own
-        color choice for the class project, not Marriott’s official palette.
+        I chose deep navy, warm cream, and warm gold for a calm, polished look
+        with clear contrast. This palette is my independent design choice for
+        the course project and is not an official Marriott brand palette.
       </p>
 
       <div class="swatches">
@@ -130,8 +131,8 @@
           <div class="swatch-color swatch-navy"></div>
           <p>
             <strong>Deep navy — #17324D</strong><br>
-            I will use navy for the header, footer, and main headings. White
-            text will appear on the navy background.
+            Used for the header, footer, primary buttons, and headings where
+            high contrast is needed.
           </p>
         </div>
 
@@ -139,8 +140,8 @@
           <div class="swatch-color swatch-cream"></div>
           <p>
             <strong>Warm cream — #F6F1E7</strong><br>
-            I will use cream for the page background and light panels, with
-            dark text for readability.
+            Used for the page background and light card/panel surfaces with
+            dark body text.
           </p>
         </div>
 
@@ -148,49 +149,38 @@
           <div class="swatch-color swatch-gold"></div>
           <p>
             <strong>Warm gold — #8A5B13</strong><br>
-            I will use gold for small accents, links, and section underlines
-            on light backgrounds.
+            Used for accents, borders, underlines, and accessible highlights.
           </p>
         </div>
       </div>
-
-      <p>
-        I have applied these colors to this planning document as well: navy
-        appears in the header and headings, cream in the page background and
-        wireframe panels, and gold in links and accents.
-      </p>
     </section>
 
     <section aria-labelledby="typography-heading">
       <h2 id="typography-heading">5. Typography</h2>
 
       <p>
-        I chose two common font families so the text should remain readable on
-        different devices.
+        I chose two classic, readable font families across the site:
       </p>
 
       <p class="sample-heading">
         <strong>Georgia, serif — headings</strong><br>
-        I will use Georgia for the page title and section headings because I
-        like its clear, classic style.
+        Used for <code>h1</code>, <code>h2</code>, and <code>h3</code> headings
+        for an editorial, welcoming feel.
       </p>
 
       <p class="sample-body">
         <strong>Arial, sans-serif — body text</strong><br>
-        I will use Arial for paragraphs, navigation, lists, form labels, and
-        captions because it is simple to read on screens.
+        Used for body copy, navigation links, buttons, cards, and form labels
+        for strong screen legibility.
       </p>
-
-      <p>I have applied both font choices to this planning document.</p>
     </section>
 
     <section aria-labelledby="wireframes-heading">
       <h2 id="wireframes-heading">6. Home Page Wireframes</h2>
 
       <p>
-        These sketches show how I plan to arrange the home-page content on a
-        phone and on a wider screen. They show the layout, not the finished
-        design.
+        These layout diagrams show the planned structure for mobile and wider
+        screens.
       </p>
 
       <div class="wireframe-grid">
@@ -206,9 +196,9 @@
             <div class="box mobile-hero">Hero image</div>
             <div class="box">Welcome heading and short introduction</div>
             <div class="box">Explore the guide button</div>
-            <div class="box">Rooms and dining card</div>
+            <div class="box">Rooms &amp; dining card</div>
             <div class="box">Amenities card</div>
-            <div class="box">Kampala location card</div>
+            <div class="box">Entebbe location card</div>
             <div class="box">Location details and footer links</div>
           </div>
         </figure>
@@ -224,8 +214,8 @@
             <div class="wide-nav">
               <div class="box">Brand</div>
               <div class="box">Home</div>
-              <div class="box">Rooms and Dining</div>
-              <div class="box">Meetings and Kampala</div>
+              <div class="box">Rooms &amp; Amenities</div>
+              <div class="box">Discover Entebbe</div>
             </div>
 
             <div class="wide-hero">
@@ -237,12 +227,12 @@
             </div>
 
             <div class="wide-cards">
-              <div class="box">Rooms and dining</div>
+              <div class="box">Rooms &amp; dining</div>
               <div class="box">Amenities</div>
-              <div class="box">Kampala guide</div>
+              <div class="box">Entebbe guide</div>
             </div>
 
-            <div class="box">Location details</div>
+            <div class="box">Location &amp; airport details</div>
             <div class="box">Footer and references link</div>
           </div>
         </figure>
@@ -252,8 +242,7 @@
 
   <footer>
     <p>
-      Prepared by Dahline Kimbugwe · WDD 131 · W05 Project · Website Planning
-      Document
+      Prepared by Dahline Kimbugwe · WDD 131 · Website Planning Document
     </p>
   </footer>
 </body>

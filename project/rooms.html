@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Dahline Kimbugwe">
+    <meta name="description" content="Explore rooms, dining options, and amenities for Entebbe Marriott Hotel, filter by category, and save favorites to your stay plan.">
+    <title>Rooms &amp; Amenities | Entebbe Marriott Hotel Visitor Guide</title>
+
+    <link rel="stylesheet" href="styles/project.css">
+    <link rel="stylesheet" href="styles/project-large.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="brand-box">
+            <a href="index.html" class="brand-link">
+                <img
+                    src="images/marriott-logo.webp"
+                    alt="Marriott Hotel logo"
+                    width="90"
+                    height="60"
+                >
+                <span class="site-title">Entebbe Marriott Guide</span>
+            </a>
+        </div>
+
+        <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html" aria-current="page">Rooms &amp; Amenities</a></li>
+                <li><a href="discover.html">Discover Entebbe</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner" aria-labelledby="rooms-heading">
+            <div class="section-inner">
+                <h1 id="rooms-heading">Rooms, Dining &amp; Amenities</h1>
+                <p>
+                    Browse sample accommodations, dining experiences, and hotel amenities. Filter by category or save items to your local stay plan.
+                </p>
+            </div>
+        </section>
+
+        <section id="amenities-section" class="catalog-section" aria-labelledby="catalog-heading">
+            <div class="section-inner">
+                <div class="catalog-header">
+                    <div>
+                        <h2 id="catalog-heading">Accommodations &amp; Features</h2>
+                        <p id="results-count" class="results-count">Showing all items</p>
+                    </div>
+
+                    <div class="filter-group" role="group" aria-label="Filter items by category">
+                        <button type="button" class="filter-btn active" data-category="all">All</button>
+                        <button type="button" class="filter-btn" data-category="Rooms">Rooms</button>
+                        <button type="button" class="filter-btn" data-category="Dining">Dining</button>
+                        <button type="button" class="filter-btn" data-category="Wellness">Wellness</button>
+                    </div>
+                </div>
+
+                <div id="catalog-grid" class="catalog-grid" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="saved-section" aria-labelledby="saved-heading">
+            <div class="section-inner">
+                <div class="saved-header">
+                    <div>
+                        <h2 id="saved-heading">Saved Stay Plan</h2>
+                        <p id="saved-summary">No items saved yet.</p>
+                    </div>
+                    <button id="clear-saved-btn" type="button" class="clear-btn">Clear Saved</button>
+                </div>
+                <ul id="saved-list" class="saved-list"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Entebbe Marriott Hotel Visitor Guide · Uganda</p>
+
+        <nav aria-label="Footer navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms &amp; Amenities</a></li>
+                <li><a href="discover.html">Discover Entebbe</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+        </nav>
+
+        <p>Independent student project by Dahline Kimbugwe &copy; 2026</p>
+    </footer>
+</body>
+</html>

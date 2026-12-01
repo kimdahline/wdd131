@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background: grey;
+    color: aliceblue;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+/* Hamburger button design */
+#menu {
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: aliceblue;
+    cursor: pointer;
+    padding: 0 0.5rem;
+}
+
+/* Injects the 3-line hamburger icon */
+#menu::before {
+    content: "≡";
+}
+
+/* Changes icon to X when toggled open */
+#menu.open::before {
+    content: "×";
+}
+
+/* Hide nav links by default on small screens */
+nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #555;
+}
+
+nav.open {
+    display: block;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+nav a {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: aliceblue;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}

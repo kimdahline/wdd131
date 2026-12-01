@@ -1,0 +1,25 @@
+@media (min-width:480px) {
+    #menu{
+        display: none;
+    }
+
+     header {
+        padding: 1rem clamp(2rem, 5vw, 5rem);
+    }
+
+    header nav,
+    header nav.open{
+        position: static;
+        display:block;
+        width: auto;
+        background-color: transparent;
+    }
+
+    header nav li {
+        display: flex;
+        
+        flex-direction: row;
+        align-items: center;
+         gap: clamp(1rem, 2vw, 2rem);
+    }
+}

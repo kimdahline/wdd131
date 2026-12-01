@@ -1,0 +1,106 @@
+@media (min-width: 48rem) {
+    header {
+        padding: 0.9rem clamp(1.5rem, 4vw, 4rem);
+    }
+
+    .brand-link {
+        font-size: 1.15rem;
+    }
+
+    .brand-link img {
+        width: 86px;
+    }
+
+    #menu {
+        display: none;
+    }
+
+    header nav,
+    header nav.open {
+        position: static;
+        display: block;
+        width: auto;
+        border: 0;
+    }
+
+    header nav ul {
+        flex-direction: row;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    header nav a {
+        padding: 0.55rem 0.9rem;
+        border-top: 0;
+        border-radius: 4px;
+    }
+
+    .section-inner {
+        padding: 3.5rem 0;
+    }
+
+    .hero-section,
+    .hero-section img {
+        min-height: 460px;
+        max-height: 680px;
+    }
+
+    .overlay-text {
+        width: min(75%, 760px);
+        padding: 2.25rem 2.75rem;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .location-layout {
+        grid-template-columns: 1.35fr 1fr;
+        gap: 2.5rem;
+    }
+
+    /* Rooms page */
+    .catalog-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+    }
+
+    .catalog-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Discover page */
+    .meetings-layout {
+        grid-template-columns: 1.15fr 1fr;
+        gap: 2.5rem;
+    }
+
+    .form-layout {
+        grid-template-columns: 1fr 1.35fr;
+        gap: 2.5rem;
+    }
+}
+
+/* References page */
+.ref-subhead {
+    margin-top: 2rem;
+}
+
+.reference-list {
+    list-style: disc;
+    padding-left: 1.5rem;
+    display: grid;
+    gap: 0.75rem;
+    max-width: 75ch;
+}
+
+.reference-list a {
+    color: var(--accent-color);
+    font-weight: 700;
+}
+
+.reference-list a:hover,
+.reference-list a:focus-visible {
+    color: var(--primary-color);
+}
